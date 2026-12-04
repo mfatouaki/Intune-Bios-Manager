@@ -26,8 +26,8 @@ Always test on one device first. Run the build with `-WhatIf` before you publish
 ## Requirements
 
 - Windows PowerShell 5.1, 64-bit
-- HP Client Management Script Library (HPCMSL) 1.9.0 in `Modules/HP` (not in this repo)
-- [Microsoft Win32 Content Prep Tool](https://github.com/microsoft/Microsoft-Win32-Content-Prep-Tool) (`IntuneWinAppUtil.exe`) in `Tools` (not in this repo)
+- HP Client Management Script Library (HPCMSL) 1.9.0 in `Modules/HP`. HP's license does not allow redistribution, so it is not in this repo. Install it with one command: `.\Scripts\Install-HPModules.ps1` (downloads it from the PowerShell Gallery).
+- [Microsoft Win32 Content Prep Tool](https://github.com/microsoft/Microsoft-Win32-Content-Prep-Tool) (`IntuneWinAppUtil.exe`), included in `Tools` unchanged. See [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md)
 - An Entra app registration with a certificate, allowed to create Win32 apps through Graph
 
 ## Configure
