@@ -1,6 +1,6 @@
 # Intune BIOS Manager
 
-> **Work in progress.** I am still developing this tool and it is not stable yet. Things can change or break. Test it in a lab before any production use.
+> **Status: under active development.** This project is not yet stable. Behavior and configuration may change between commits. Validate it in a test environment before any production use.
 
 PowerShell tool that builds BIOS update packages for HP and Dell, publishes them to Microsoft Intune as Win32 apps, and installs them on devices with safety checks.
 
