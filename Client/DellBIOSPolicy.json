@@ -1,0 +1,10 @@
+{
+  "SchemaVersion": 1,
+  "FileName": "DellBIOS.exe",
+  "Arguments": ["/s"],
+  "SuccessCodes": [0, 2],
+  "MinimumBatteryPercent": 50,
+  "BitLockerSuspendReboots": 1,
+  "UpdaterTimeoutSeconds": 900
+}
+

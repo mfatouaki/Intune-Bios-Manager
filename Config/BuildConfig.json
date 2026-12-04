@@ -1,0 +1,65 @@
+{
+  "SchemaVersion": 1,
+  "OutputPath": "Data",
+  "TenantId": "00000000-0000-0000-0000-000000000000",
+  "ClientId": "",
+  "CertificateThumbprint": "",
+  "CertificateStore": "CurrentUser",
+  "PilotGroupId": "00000000-0000-0000-0000-000000000000",
+  "AssignmentIntent": "available",
+  "LoggingRetentionDays": 30,
+  "Timeouts": {
+    "HttpSeconds": 30,
+    "DownloadSeconds": 1800,
+    "CatalogSeconds": 180,
+    "ExtractionSeconds": 600,
+    "HttpAttempts": 3,
+    "GraphSeconds": 30,
+    "UploadSeconds": 1800
+  },
+  "Providers": {
+    "HP": {
+      "ModuleRoot": "Modules\\HP",
+      "ModuleVersion": "1.9.0",
+      "AllowedHosts": [
+        "hpia.hpcloud.hp.com",
+        "ftp.hp.com",
+        "ftp.ext.hp.com"
+      ],
+      "ReferenceUrl": "https://hpia.hpcloud.hp.com/ref/"
+    },
+    "Dell": {
+      "AllowedHosts": [
+        "downloads.dell.com",
+        "dl.dell.com"
+      ],
+      "BIOSIndexUrl": "https://downloads.dell.com/catalog/CatalogIndexPC.cab"
+    }
+  },
+  "Client": {
+    "PasswordRequired": true
+  },
+  "Models": [
+    {
+      "Key": "HP-640-G11",
+      "Enabled": true,
+      "OEM": "HP",
+      "Model": "EliteBook 640 14 inch G11 Notebook PC",
+      "PlatformIds": [
+        "8C86"
+      ],
+      "OSRelease": "24H2"
+    },
+    {
+      "Key": "Dell-7420",
+      "Enabled": false,
+      "OEM": "Dell",
+      "Model": "Latitude 7420",
+      "PlatformIds": [
+        "0A36",
+        "0A37"
+      ],
+      "OSRelease": "24H2"
+    }
+  ]
+}

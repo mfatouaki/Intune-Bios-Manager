@@ -1,0 +1,17 @@
+{
+  "SchemaVersion": 1,
+  "MinimumBatteryPercent": 50,
+  "BitLockerSuspendReboots": 1,
+  "UpdaterTimeoutSeconds": 900,
+  "Tools": [
+    {
+      "FileName": "HpFirmwareUpdRec64.exe",
+      "VerifiedFileVersions": [],
+      "Arguments": ["-s", "-r"],
+      "SuccessCodes": [0, 3010],
+      "NoChangeCodes": [282],
+      "ImageSelection": "SingleBinBesideUtility"
+    }
+  ]
+}
+
