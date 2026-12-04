@@ -45,3 +45,7 @@ Edit `Config/BuildConfig.json`. The values in this repo are examples: tenant ID,
 ```
 
 Offline checks: `Tests/Test-Offline.ps1`.
+
+## License
+
+The code written for this project is under the [MIT License](LICENSE). Third-party components keep their own licenses; see [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
